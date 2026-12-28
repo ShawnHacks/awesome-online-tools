@@ -5810,6 +5810,14 @@
     "featured": false
   },
   {
+    "name": "Screentell",
+    "url": "https://screentell.com/",
+    "description": "Browser-based screen recorder and video editor that captures screen, camera and audio, then trims, crops, speeds up and adds focus zoom.",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
